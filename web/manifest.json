@@ -1,0 +1,35 @@
+﻿{
+    "name": "旅行规划 - Travel Planner",
+    "short_name": "旅行规划",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0A0A0F",
+    "theme_color": "#0A0A0F",
+    "description": "个人出国旅行轻量规划工具 - 日程管理、预算追踪、打包清单、出行文档",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
